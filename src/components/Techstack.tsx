@@ -1,167 +1,79 @@
+import type { IconType } from "react-icons";
 import { Col, Row } from "react-bootstrap";
-import { DiPython } from "react-icons/di";
 import {
-  SiPostgresql,
-  SiNpm,
-  SiGit,
-  SiReact,
+  SiPython,
+  SiTypescript,
   SiJavascript,
-  SiTailwindcss,
-  SiCss3,
-  SiHtml5,
-  SiPhp,
-  SiC,
   SiCplusplus,
-  SiKotlin,
-  SiDart,
-  SiSelenium,
-  SiUnity,
-  SiMysql,
-  SiFlutter,
-  SiAssemblyscript,
+  SiOpenai,
+  SiAnthropic,
+  SiGooglegemini,
+  SiLangchain,
+  SiPytorch,
   SiTensorflow,
-  SiFastapi,
-  SiFirebase,
-  SiFlask,
+  SiReact,
+  SiNextdotjs,
+  SiTailwindcss,
   SiNodedotjs,
-  SiMongodb,
-  SiDocker,
   SiExpress,
+  SiFastapi,
+  SiExpo,
+  SiElectron,
+  SiPostgresql,
+  SiMongodb,
+  SiSqlite,
+  SiFirebase,
+  SiTwilio,
+  SiStripe,
+  SiDocker,
+  SiAmazonwebservices,
+  SiGithubactions,
+  SiVercel,
+  SiGit,
 } from "react-icons/si";
+
+const skills: { label: string; Icon: IconType }[] = [
+  { label: "Python", Icon: SiPython },
+  { label: "TypeScript", Icon: SiTypescript },
+  { label: "JavaScript", Icon: SiJavascript },
+  { label: "C++", Icon: SiCplusplus },
+  { label: "OpenAI", Icon: SiOpenai },
+  { label: "Anthropic", Icon: SiAnthropic },
+  { label: "Gemini", Icon: SiGooglegemini },
+  { label: "LangGraph", Icon: SiLangchain },
+  { label: "PyTorch", Icon: SiPytorch },
+  { label: "TensorFlow", Icon: SiTensorflow },
+  { label: "React", Icon: SiReact },
+  { label: "Next.js", Icon: SiNextdotjs },
+  { label: "Tailwind CSS", Icon: SiTailwindcss },
+  { label: "Node.js", Icon: SiNodedotjs },
+  { label: "Express.js", Icon: SiExpress },
+  { label: "FastAPI", Icon: SiFastapi },
+  { label: "React Native", Icon: SiReact },
+  { label: "Expo", Icon: SiExpo },
+  { label: "Electron", Icon: SiElectron },
+  { label: "PostgreSQL", Icon: SiPostgresql },
+  { label: "MongoDB", Icon: SiMongodb },
+  { label: "SQLite", Icon: SiSqlite },
+  { label: "Firebase", Icon: SiFirebase },
+  { label: "Twilio", Icon: SiTwilio },
+  { label: "Stripe", Icon: SiStripe },
+  { label: "Docker", Icon: SiDocker },
+  { label: "AWS", Icon: SiAmazonwebservices },
+  { label: "GitHub Actions", Icon: SiGithubactions },
+  { label: "Vercel", Icon: SiVercel },
+  { label: "Git", Icon: SiGit },
+];
 
 export function Techstack() {
   return (
     <Row className="skillset-row">
-      
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Python</span>
-        <DiPython title="Python" />
-      </Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">C</span>
-        <SiC title="C" />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">C++</span>
-        <SiCplusplus title="C++" ></SiCplusplus>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Kotlin</span>
-        <SiKotlin title="Kotlin" />
+      {skills.map(({ label, Icon }) => (
+        <Col xs={4} md={2} className="tech-icons" key={label}>
+          <span className="tech-label">{label}</span>
+          <Icon title={label} />
         </Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">HTML5</span>
-        <SiHtml5 title="HTML5" />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">CSS3</span>
-        <SiCss3 title="CSS3" />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Tailwind CSS</span>
-        <SiTailwindcss title="Tailwind CSS" />
-      </Col>
-
-      {/* Languages */}
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">JavaScript</span>
-        <SiJavascript title="JavaScript" />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">PHP</span>
-        <SiPhp title="PHP" />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Dart</span>
-        <SiDart title="Dart" /></Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Flutter</span>
-        <SiFlutter title="Flutter" />
-      </Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">TensorFlow</span>
-        <SiTensorflow title="TensorFlow" />
-      </Col>
-      
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Flask</span>
-        <SiFlask title="Flask" />
-      </Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">FastAPI</span>
-        <SiFastapi title="FastAPI" /></Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Node.js</span>
-        <SiNodedotjs title="Node.js" />
-      </Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Express.js</span>
-        <SiExpress title="Express.js" />
-      </Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">MongoDB</span>
-        <SiMongodb title="MongoDB" />
-      </Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Docker</span>
-        <SiDocker title="Docker" />
-      </Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Selenium</span>
-        <SiSelenium title="Selenium" />
-      </Col>
-
-      {/* Front-end Frameworks */}
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">React</span>
-        <SiReact title="React" />
-      </Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">React Native</span>
-        <SiReact title="React" />
-      </Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Unity</span>
-        <SiUnity title="Unity" /></Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Git</span>
-        <SiGit title="Git" />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">npm</span>
-        <SiNpm title="npm" />
-      </Col>
-     
-  
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">AssemblyScript</span>
-        <SiAssemblyscript title="AssemblyScript" /></Col>
-
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">MySQL</span>
-        <SiMysql title="MySQL" /></Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">Firebase</span>
-        <SiFirebase title="Firebase" />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <span className="tech-label">PostgreSQL</span>
-        <SiPostgresql title="PostgreSQL" />
-      </Col>
-      
+      ))}
     </Row>
   );
 }

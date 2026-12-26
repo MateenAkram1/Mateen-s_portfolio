@@ -7,23 +7,23 @@ export function AboutCard() {
         <blockquote className="blockquote mb-0">
           <p>
             Hello! I'm <span className="purple">Mateen Akram</span>, an{" "}
-            <span className="purple">AI Engineer</span> and{" "}
-            <span className="purple">Full Stack Software Developer</span> with
-            hands-on experience building scalable AI-powered web applications,
-            automation systems, REST APIs, and real-time communication platforms.
+            <span className="purple">AI</span> and{" "}
+            <span className="purple">Full Stack Engineer</span>. I build the AI
+            in a product and the product around it: model pipelines and agents,
+            the APIs and data they run on, and the web and mobile apps people
+            use.
             <br />
             <br />
             I hold a <span className="purple">Bachelor of Science in Computer Science</span> from{" "}
-            <span className="purple">FAST-NUCES</span> (CGPA 3.16) and currently work as a{" "}
-            <span className="purple">Software Engineer</span> at BitPix Soft, where I develop
-            intelligent voice AI and backend systems. I've also delivered AI automation
-            solutions at Robx.AI, spanning chatbots, workflow orchestration, and
-            business process automation.
+            <span className="purple">FAST-NUCES</span> (CGPA 3.16) and currently work as an{" "}
+            <span className="purple">Associate Software Engineer</span> at RipeSeed, on
+            Motored, a car maintenance app for iOS and Android. Before that I built voice AI and a contract
+            analysis RAG system at BitPix Soft, and AI automation at Robx.AI.
             <br />
             <br />
-            I love turning <span className="purple">complex challenges</span> into
-            production-ready products and enjoy working with{" "}
-            <span className="purple">Python, FastAPI, Next.js, React, LLMs, and Docker</span>.
+            I like owning a feature from <span className="purple">spec to launch</span>,
+            and I work mostly with{" "}
+            <span className="purple">Python, TypeScript, Next.js, React, FastAPI, LangGraph, and PostgreSQL</span>.
           </p>
         </blockquote>
       </Card.Body>
