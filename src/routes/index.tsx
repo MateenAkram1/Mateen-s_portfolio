@@ -36,10 +36,10 @@ function RouteComponent() {
                 <Type
                   strings={[
                     "AI Engineer",
-                    "Full Stack Developer",
-                    "Software Engineer",
-                    "Backend & API Developer",
-                    "ML & LLM Integrations",
+                    "Full Stack Engineer",
+                    "LLM Agents & RAG",
+                    "Web, Mobile & APIs",
+                    "Real-Time Voice AI",
                   ]}
                 />
               </div>
@@ -63,29 +63,31 @@ function RouteComponent() {
                 LET ME <span className="purple"> INTRODUCE </span> MYSELF
               </h1>
               <p className="home-about-body">
-                I'm an <b className="purple">AI Engineer</b> and{" "}
-                <b className="purple">Full Stack Software Developer</b> based in
-                Lahore, Pakistan, with a Bachelor of Computer Science degree from{" "}
-                <b className="purple">FAST-NUCES</b>. I build scalable{" "}
-                <b className="purple">AI-powered web apps</b>, automation pipelines,
-                REST APIs, and real-time communication platforms.
+                I'm an <b className="purple">AI</b> and{" "}
+                <b className="purple">Full Stack Engineer</b> based in Lahore,
+                Pakistan, with a Bachelor of Computer Science degree from{" "}
+                <b className="purple">FAST-NUCES</b>. I build the AI in a
+                product and the product around it:{" "}
+                <b className="purple">LLM pipelines and agents</b>, the APIs
+                and data they run on, and the web and mobile apps people use.
                 <br />
                 <br />
                 Proficient in{" "}
                 <i>
                   <b className="purple">Python</b>,{" "}
-                  <b className="purple">FastAPI</b>,{" "}
+                  <b className="purple">TypeScript</b>,{" "}
                   <b className="purple">Next.js</b>,{" "}
                   <b className="purple">React</b>,{" "}
-                  <b className="purple">Node.js</b>, and{" "}
-                  <b className="purple">TensorFlow</b>
+                  <b className="purple">FastAPI</b>, and{" "}
+                  <b className="purple">PostgreSQL</b>
                 </i>
-                , with strong experience in LLM integrations, Docker, and Agile
-                product development.
+                , with strong experience in LangGraph agents, RAG, real-time
+                voice, React Native, and Docker.
                 <br />
                 <br />
-                Currently at <b className="purple">BitPix Soft</b>, I work on
-                voice AI platforms and backend architecture. I enjoy turning{" "}
+                Currently at <b className="purple">RipeSeed</b>, I work on
+                Motored, a car maintenance app on the App Store and Google
+                Play. I enjoy turning{" "}
                 <i>
                   <b className="purple">complex problems</b>
                 </i>{" "}
